@@ -1,0 +1,286 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Plane atlas thickness of finite posets; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\at}{\operatorname{at}}
+\newcommand{\dm}{\operatorname{dmap}}
+\title{Unbounded plane atlas thickness in dimension three\\
+with partition thickness two.\\[4pt]
+\large Extending Fishburn's separation to answer the question of\\
+Felsner, Hodor, Ortali and Wolff}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{28 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Fishburn's partition theorem (1990, doi:10.1137/0403042, abstract)
+already implies a negative answer to the open problem on dimension
+and atlas thickness in \emph{Navigating Posets with Few Maps}
+(arXiv:2605.20877v3, \S6, item~2, p.~12).
+We strengthen this answer by keeping both dimension and partition
+thickness fixed at three and two, respectively. In our dimension-three
+plane examples each substitution multiplies the minimum number of maps
+by $3/2$ and rounds up. Counting the lower blocks served by each map
+gives an exact formula for unequal blocks in any map dimension at least two.
+\end{abstract}
+
+\section{The question}
+Felsner, Hodor, Ortali and Wolff end their second open problem
+\cite[\S6, p.~12]{fh} with the following sentence.
+\begin{quote}
+``It would be interesting to understand if dimension and atlas thickness are
+functionally equivalent or not.''
+\end{quote}
+The answer is no. Their Theorem~1 \cite[p.~3]{fh} bounds dimension by
+twice the plane atlas thickness. No function of dimension bounds the
+number of maps, even at dimension three.
+
+For a nonempty finite poset $P$, a \emph{realizer} is a family of linear
+extensions with intersection $P$. Its minimum size is the dimension
+$\dim P$. Following
+\cite[pp.~2--3]{fh} and the suggestion in \cite[\S6, item~1]{fh},
+take an injective map $\mu:P\to\mathbb R^d$, with $d\ge2$. An element
+$x$ is \emph{tight} if for every $y\in P$
+\[
+ x\le_P y\quad\Longleftrightarrow\quad
+ \mu_c(x)\le\mu_c(y)\quad\text{for all }1\le c\le d.
+\]
+An \emph{atlas} is a family of such maps making every point tight at least
+once. Write $\at_d(P)$ for its minimum size and $\dm_d(P)$ for the
+maximum number of tight points on one map.
+A map for $x$ alone can place $x$ at zero, its strict successors at
+distinct positive vectors and all other points at distinct negative vectors.
+
+Fishburn's thickness $\tau(P)$ is the fewest parts in a partition into
+induced orders of dimension at most two \cite[abstract]{fish}.
+Assign each point to a plane map where it is tight. Each part inherits
+exactly the dominance order, realized by sorting on each coordinate with
+ties broken by the other. Thus $\tau(P)\le\at_2(P)$. Fishburn's
+dimension-three posets with unbounded $\tau$ \cite[abstract]{fish}
+already give the negative answer. We keep $\tau=2$ by exploiting the
+comparisons that a tight point must also get right outside its part.
+
+\newpage
+\section{Substituting arbitrary blocks}
+The standard example $S_n$ of Dushnik and Miller \cite{dm}
+has lower letters $a_1,\ldots,a_n$ and upper letters $b_1,\ldots,b_n$,
+with just $a_i<b_j$ for $i\ne j$ as strict relations
+\cite[p.~7]{fh}. Substitution retains the order inside each block
+and compares distinct blocks according to their letters.
+
+\begin{theorem}\label{sum}
+Fix $n\ge3$ and $d\ge2$. Form $P$ from disjoint nonempty finite
+posets $A_i$ and $B_i$ for $1\le i\le n$. The only relations between
+blocks put every point of $A_i$ below every point of $B_j$ for $i\ne j$.
+On an injection $\mu:P\to\mathbb R^d$, a point $x$ is tight if
+$\mu(x)\le\mu(y)$ coordinatewise exactly for $y\ge_P x$.
+The minimum number $\at_d(P)$ of maps covering all points by tightness is
+\[
+ \at_d(P)=\max\left\{\max_i\at_d(A_i),\ \max_i\at_d(B_i),\
+       \left\lceil\frac{\sum_{i=1}^n\at_d(A_i)}{d}\right\rceil\right\}.
+\]
+The maximum number $\dm_d(P)$ of tight points on one map equals
+the sum of all $\dm_d(B_i)$ plus the largest $\min(d,n)$ values
+of $\dm_d(A_i)$ added together.
+\end{theorem}
+
+\begin{proof}
+Say a map serves a block if some point in it is tight. It serves at most
+$d$ lower blocks, by the following extension of \cite[Lemma~12, p.~7]{fh}.
+For each such block choose a tight $x_i\in A_i$ and any $y_i\in B_i$.
+Since $x_i\not\le y_i$, some coordinate $c$ has $\mu_c(y_i)<\mu_c(x_i)$.
+Indices $i\ne j$ cannot use the same coordinate, since that would give
+\[
+ \mu_c(y_i)<\mu_c(x_i)\le\mu_c(y_j)<\mu_c(x_j)\le\mu_c(y_i).
+\]
+Restriction preserves tightness in a block. Thus an atlas must serve
+each block at least as often as its thickness. Counting lower blocks
+with multiplicity gives the ceiling bound. These observations also
+give the upper bound on $\dm_d(P)$.
+
+Conversely we can serve any $r=\min(d,n)$ lower letters together with
+all upper letters. Using the row pattern of Dushnik and Miller
+\cite[p.~604]{dm} to generalize \cite[Fig.~3, p.~8]{fh}, choose a set
+$I$ of $r$ indices. For each $i\in I$ take the ranks in one order
+\[
+ (a_j:j\ne i),\quad b_i,\quad a_i,\quad
+ (b_j:j\notin I),\quad (b_j:j\in I\setminus\{i\}).
+\]
+Use opposite orders of the unselected upper letters in two rows and
+repeat a row for spare coordinates. All other choices of order are free.
+Each selected lower letter is last among lowers in its own row and
+precedes exactly its required upper letters there. Every required
+comparison holds in all rows. Upper letters are pairwise reversed
+somewhere in each direction, and no upper precedes a lower in every row.
+
+In each coordinate replace rank $s$ by $(s,s+1)$, scaling the block's
+own coordinate into it by an increasing affine map. This preserves all
+within-block comparisons of images and forces the prescribed comparisons
+between blocks. Hence points tight locally at the selected letters
+remain tight globally. Choosing optimal single maps and the $r$ largest
+lower contributions attains the claimed sum.
+
+Let $k$ be the displayed maximum. List minimum atlases of the lower
+blocks consecutively and distribute the list cyclically over $k$ columns.
+Each block occurs at most once per column since its list has length at
+most $k$. Each column gets at most $d$ entries since the total is at
+most $dk$. Independently place each upper atlas in distinct columns.
+Fill blanks arbitrarily and enlarge each column's lower selection to $r$.
+The construction gives one map per column covering all assigned points.
+\end{proof}
+
+\newpage
+\section{Two families with the same atlas size}
+Start with singletons $W_0,T_0$. For $W_{m+1}$ put a copy of $W_m$ at
+each letter of $S_n$. Thus $W_m$ orders words of length $m$ by the first
+differing letter. For $T_{m+1}$ put a copy of $T_m$ at each lower letter
+of $S_n$ and keep each upper letter a singleton.
+
+\begin{corollary}\label{powers}
+Fix $n\ge3$ and $2\le d<n$. Starting from a singleton, iterate substitution
+into the standard example $S_n$ either at all letters or just at the lower
+letters with singleton upper blocks. After $m\ge1$ steps either poset
+has dimension $n$ and atlas thickness in $\mathbb R^d$ equal to $t_m$, where
+\[
+ t_0=1,\qquad t_{j+1}=\lceil nt_j/d\rceil,\qquad t_m\ge(n/d)^m .
+\]
+With substitution at all letters the size is $(2n)^m$ and the maximum
+number of tight points on one such map is $(n+d)^m$.
+\end{corollary}
+
+\begin{proof}
+At step $j+1$ each lower block needs $t_j$ maps and each upper block
+at most $t_j$. Theorem~\ref{sum} gives the recurrence, hence the bound
+by dropping the ceilings. For full substitution the size multiplies by $2n$
+and the maximum tight count by $n+d$.
+
+We use the standard-example realizer of Dushnik and Miller
+\cite[proof of Theorem~4.1, p.~604]{dm}, who show that $n$ orders suffice
+and that no single linear extension reverses two distinct pairs $(a_i,b_i)$.
+Taking all indices in our rank construction gives exactly such a realizer of
+$S_n$. By the construction in Hiraguchi's dimension formula for a sum of
+posets \cite[\S4, (4.1), pp.~82--83]{hir}, realizers of length $n$ compose
+under substitution
+by replacing each letter in row $i$ by row $i$ of
+its block's realizer. Each comparison is decided within one block or by
+the two letters. Repeating orders as needed thus gives the upper bound
+by induction. Conversely, representatives of all blocks induce $S_n$.
+Each pair $a_i,b_i$ requires an extension putting $b_i$ first, and two
+such reversals would give $b_i<a_i<b_j<a_j<b_i$.
+\end{proof}
+
+Fishburn gives $\tau(S_n)=2$ for $n\ge3$ \cite[abstract, sentence~5]{fish}.
+For $S_3$, $\at_2=2$ and $\dm_2=5$ \cite[Fig.~2 and text, p.~3]{fh}.
+Here $t_m$ starts $1,2,3,5$ for $d=2$. Rounding once gives
+$\lceil27/8\rceil=4$, but four maps cover at most eight of the nine
+required lower-block incidences.
+
+\begin{corollary}\label{split}
+Fix $n\ge3$. Starting from a singleton, substitute the preceding
+poset at each lower letter of the standard example $S_n$ and singletons
+at its upper letters. After $m\ge1$ steps the minimum number of parts
+inducing orders of dimension at most two is $\min\{m+1,\lceil n/2\rceil\}$.
+In particular, for $n=3$ both the dimension and the partition thickness
+stay fixed at three and two, respectively, while plane atlas thickness
+is at least $(3/2)^m$.
+\end{corollary}
+\begin{proof}
+Put $c=\lceil n/2\rceil$ and $q=\tau(T_{m-1})$. Colour each lower copy
+optimally with the same $q$ colours. The lower copies are mutually incomparable,
+so each colour still has dimension at most two by Hiraguchi's formula
+\cite[(4.1)]{hir}. Give the upper antichain a new colour to get $q+1$.
+Alternatively, if $q\le c$, distribute the
+upper letters among $c$ colours, at most two per colour. All lowers
+and any two uppers induce an order of dimension at most two. Indeed,
+reverse the two rows of Theorem~\ref{sum} for the corresponding two
+selected lowers and interchange $a_i$ and $b_i$. Thus each colour
+induces an order of dimension at most two by Hiraguchi's construction
+\cite[(4.1)]{hir}, omitting empty blocks.
+
+At least $q$ colours are necessary. With just $q$, every colour occurs in
+every lower copy. Three upper letters of one colour together with
+one point of that colour in each matching lower copy would induce
+$S_3$, of dimension three. Thus
+$q\ge c$ in this case. Starting at $\tau(T_0)=1$, the value therefore
+increases by one until it reaches $c$ and stays there.
+Corollary~\ref{powers} gives the dimension and atlas bound.
+\end{proof}
+
+\newpage
+\section{Sharing linear extensions}
+Item~3 of \cite[\S6, p.~12]{fh} proposes a budget of $k\dim P$ linear
+extensions for a positive integer $k$. How many of them must we
+consult to recover all successors of a given point, including the point itself?
+
+\begin{corollary}\label{budget}
+Let $n\ge3$ and $k,m\ge1$ be integers.
+For the length-$m$ lexicographic power $P$ of the standard example $S_n$,
+let $t_P(k)$ be the least $t$ allowing a family of at most $kn$ linear
+extensions in which, for each $x$, the intersection of at most $t$ final
+segments starting at $x$ equals $\{y:x\le_P y\}$. Then $t_P(k)=n$ whenever
+\[
+ \left(\frac{n}{n-1}\right)^m>\binom{kn}{n-1}.
+\]
+Thus the largest possible $t_P(k)$ over finite posets of dimension $n$
+equals $n$ for each fixed $k$.
+\end{corollary}
+\begin{proof}
+A realizer gives the upper bound on every such poset. If at most $n-1$
+orders suffice locally, enlarge the family to $kn$ indexed orders by
+repetition and each local selection to $n-1$ indices. All extensions
+keep true successors, so enlargement preserves the answer. Taking ranks
+for each subset of $n-1$ indices gives at most $\binom{kn}{n-1}$ maps to
+$\mathbb R^{n-1}$, together tight at every point. This contradicts
+Corollary~\ref{powers}. For fixed $k,n$ the inequality holds for all
+sufficiently large $m$.
+\end{proof}
+
+\paragraph{Scope of the proofs.}
+{\small\raggedright
+For the full powers $W_m$ of $S_3$, the Lean formalization in
+\href{https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/WordOrder.lean}{\texttt{WordOrder.lean}} gives three realizing ranks and
+\href{https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/DimensionLower.lean}{\texttt{DimensionLower.lean}} rules out fewer for $m\ge1$.
+Counting tight lower words, \href{https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/ChartCounting.lean}{\texttt{ChartCounting.lean}} proves
+$3^m\le k2^m$ for every plane atlas of $k$ maps.
+\href{https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean}{\texttt{FunctionalBound.lean}} combines these bounds with the count of $6^m$ words and
+deduces unbounded plane atlas thickness at dimension three.
+The exact formulas, partitions and extension bounds have written proofs.
+For $n=3$, finite examples check plane atlases for $W_m$ and $T_m$
+and both colour classes of $T_m$ through
+depth three. This result was found with trureturing, the authors' AI orchestration system; its Codex agents wrote the proof and the Lean formalization, and the note is deposited only after an independent review passes it.\par}
+
+\begin{thebibliography}{9}
+\bibitem{dm} B. Dushnik and E. W. Miller, \emph{Partially Ordered Sets},
+American Journal of Mathematics 63 (1941), 600--610.
+\href{https://doi.org/10.2307/2371374}{doi:10.2307/2371374}.
+\bibitem{fh} S. Felsner, J. Hodor, G. Ortali and A. Wolff,
+\emph{Navigating Posets with Few Maps}, 4 November 2026.
+\href{https://arxiv.org/abs/2605.20877v3}{arXiv:2605.20877v3}.
+\bibitem{fish} P. C. Fishburn, \emph{Thicknesses of Ordered Sets},
+SIAM Journal on Discrete Mathematics 3 (1990), 489--501.
+\href{https://doi.org/10.1137/0403042}{doi:10.1137/0403042}.
+\bibitem{hir} T. Hiraguchi, \emph{On the Dimension of Partially Ordered Sets},
+The Science Reports of the Kanazawa University 1 (1951), 77--94.
+\href{https://doi.org/10.24517/00011543}{doi:10.24517/00011543}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

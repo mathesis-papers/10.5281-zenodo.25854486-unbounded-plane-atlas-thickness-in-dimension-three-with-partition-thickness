@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70225,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8f4b78975c1b190c286eb43f8b8c5d0d1d1c0d877ebe7144979d33f2c4ea381b",
+      "sha256": "8f4b78975c1b190c286eb43f8b8c5d0d1d1c0d877ebe7144979d33f2c4ea381b"
+    },
+    "source": {
+      "bytes": 8852,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "3a5b9d49b43b2eab7b9c379cab48aaf420df0c7b46351021a982b98f1aa669ad",
+      "sha256": "3a5b9d49b43b2eab7b9c379cab48aaf420df0c7b46351021a982b98f1aa669ad"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Fishburn's partition theorem (1990, doi:10.1137/0403042, abstract) already implies a negative answer to the open problem on dimension and atlas thickness in Navigating Posets with Few Maps (arXiv:2605.20877v3, §6, item 2, p. 12). We strengthen this answer by keeping both dimension and partition thickness fixed at three and two, respectively. In our dimension-three plane examples each substitution multiplies the minimum number of maps by 3/2 and rounds up. Counting the lower blocks served by each map gives an exact formula for unequal blocks in any map dimension at least two.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "21d2345222851a8994563aed5616fda55d98404b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70225,
+      "sha256": "8f4b78975c1b190c286eb43f8b8c5d0d1d1c0d877ebe7144979d33f2c4ea381b",
+      "url": "/api/v1/collected-papers/felsner-hodor-ortali-wolff-2026-atlas-thickness/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2027-01-01T00:03:20.518681330Z",
+    "record": "felsner-hodor-ortali-wolff-2026-atlas-thickness",
+    "repository_name": "10.5281-zenodo.25854486-unbounded-plane-atlas-thickness-in-dimension-three-with-partition-thickness",
+    "source": {
+      "bytes": 8852,
+      "sha256": "3a5b9d49b43b2eab7b9c379cab48aaf420df0c7b46351021a982b98f1aa669ad",
+      "url": "/api/v1/collected-papers/felsner-hodor-ortali-wolff-2026-atlas-thickness/files/source?version=1"
+    },
+    "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2027-01-01T00:03:20.518681330Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+  }
+}

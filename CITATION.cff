@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2027-01-01"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/felsner-hodor-ortali-wolff-2026-atlas-thickness?version=1"
+license: "CC-BY-4.0"
