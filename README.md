@@ -5,13 +5,15 @@
 Fishburn's partition theorem (1990, doi:10.1137/0403042, abstract) already implies a negative answer to the open problem on dimension and atlas thickness in Navigating Posets with Few Maps (arXiv:2605.20877v3, §6, item 2, p. 12). We strengthen this answer by keeping both dimension and partition thickness fixed at three and two, respectively. In our dimension-three plane examples each substitution multiplies the minimum number of maps by 3/2 and rounds up. Counting the lower blocks served by each map gives an exact formula for unequal blocks in any map dimension at least two.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25854487](https://doi.org/10.5281/zenodo.25854487)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25854486](https://doi.org/10.5281/zenodo.25854486)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [felsner-hodor-ortali-wolff-2026-atlas-thickness](https://mathesis-omega-research.apps.chrono-ai.fun/papers/felsner-hodor-ortali-wolff-2026-atlas-thickness?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2027). Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/felsner-hodor-ortali-wolff-2026-atlas-thickness?version=1
+Haobo Ma, Wenlin Zhang (2027). Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff. Mathesis, version 1. https://doi.org/10.5281/zenodo.25854487
 
 ## Statement progress
 
